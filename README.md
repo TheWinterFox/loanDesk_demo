@@ -27,8 +27,6 @@ LoanDesk/
 │   ├── requests.json        # Reading-list requests
 │   └── holdings.json        # Inventory and borrowed-copy counts
 ├── reports/                 # Generated batch reports
-├── .gitignore
-└── README.md
 ```
 
 # Getting started
