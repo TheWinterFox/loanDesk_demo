@@ -1,0 +1,7 @@
+SUCCESS: ADD Hamlet 2
+SUCCESS: RETURN "Brave New World" 1
+SUCCESS: ADD Dune 1
+SUCCESS: ADD 1984 1
+ERROR: RETURN Hamlet 5 - cannot return more books than borrowed
+SUCCESS: ADD "The Little Prince" 2
+ERROR: DROP 1984 1 - Unknown command 'DROP'
